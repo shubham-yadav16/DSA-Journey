@@ -1,4 +1,4 @@
-package array;  //LC 121
+  //LC 121
 class Solution {
     public int maxProfit(int[] prices) {
 

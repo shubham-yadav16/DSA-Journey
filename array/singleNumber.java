@@ -1,6 +1,6 @@
 
 //LC - 136
-package array;  
+
 class Solution {
     public int singleNumber(int[] nums) {
         int r=0;

@@ -1,4 +1,4 @@
-package Misc;  //Lc - 365
+  //Lc - 365
 
 class Solution {
 

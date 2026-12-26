@@ -1,4 +1,4 @@
-package array;   //LC- 53  --Kadanes Algo
+ //LC- 53  --Kadanes Algo
 
 class Solution {
     public int maxSubArray(int[] nums) {
